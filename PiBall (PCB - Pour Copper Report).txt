@@ -1,0 +1,14 @@
+Pour Copper Report
+------------------
+
+Report Written:     Friday, November 05, 2021
+Project Path:       Z:\PCBs\PiBall\PiBall.prj
+Design Path:        Z:\PCBs\PiBall\PiBall.pcb
+Design Title:       
+Created:            2021-10-29 16:53:36
+Last Saved:         2021-11-05 18:22:38
+Editing Time:       10169 min
+Units:              thou (precision 0)
+
+
+End Of Report.

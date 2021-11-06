@@ -1,0 +1,22 @@
+Transfer from Schematic to PCB.
+-------------------------------
+
+Report Written:     Friday, October 29, 2021
+Design Path:        Z:\PCBs\PiBall\PiBall.pcb
+Design Title:       
+Created:            2021-10-29 17:53:36
+Last Saved:         2021-10-29 17:54:42
+Editing Time:       1 min
+Units:              thou (precision 0)
+
+Could not load component "PC817" package "SOP" into target design.
+Could not add "IC6" component "PC817" package "SOP" to target design.
+Could not add "IC7" component "PC817" package "SOP" to target design.
+Could not add "IC8" component "PC817" package "SOP" to target design.
+Could not add "IC9" component "PC817" package "SOP" to target design.
+Could not add "IC10" component "PC817" package "SOP" to target design.
+Could not add "IC11" component "PC817" package "SOP" to target design.
+Could not add "IC12" component "PC817" package "SOP" to target design.
+Could not add "IC13" component "PC817" package "SOP" to target design.
+
+End Of Report.
