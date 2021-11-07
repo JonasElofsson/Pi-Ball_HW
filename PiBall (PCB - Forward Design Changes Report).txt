@@ -6,15 +6,14 @@ Project Path:       Z:\PCBs\PiBall\pi-ball-hw\PiBall.prj
 Design Path:        Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb
 Design Title:       
 Created:            2021-10-29 16:53:36
-Last Saved:         2021-11-07 14:34:46
-Editing Time:       11478 min
+Last Saved:         2021-11-07 21:17:47
+Editing Time:       11586 min
 Units:              thou (precision 0)
 
-Added component reference "CONN14" of component "3pin_conn_wide", package "WIDE".
+Added component reference "C49" of component "Capacitor", package "0805".
 
-Connected pin "CONN14.1" to net "12V".
-Connected pin "CONN14.2" to net "+5V".
-Connected pin "CONN14.3" to net "0V".
+Connected pin "C49.1" to net "+5V".
+Connected pin "C49.2" to net "0V".
 
 
 End Of Report.
