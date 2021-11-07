@@ -1,13 +1,13 @@
 Pour Copper Report
 ------------------
 
-Report Written:     Friday, November 05, 2021
-Project Path:       Z:\PCBs\PiBall\PiBall.prj
-Design Path:        Z:\PCBs\PiBall\PiBall.pcb
+Report Written:     Sunday, November 07, 2021
+Project Path:       Z:\PCBs\PiBall\pi-ball-hw\PiBall.prj
+Design Path:        Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb
 Design Title:       
 Created:            2021-10-29 16:53:36
-Last Saved:         2021-11-05 18:22:38
-Editing Time:       10169 min
+Last Saved:         2021-11-07 14:46:00
+Editing Time:       11489 min
 Units:              thou (precision 0)
 
 

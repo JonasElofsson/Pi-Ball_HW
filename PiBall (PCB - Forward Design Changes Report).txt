@@ -1,22 +1,20 @@
 Forward Design Changes Report
 -----------------------------
 
-Report Written:     Friday, November 05, 2021
-Project Path:       Z:\PCBs\PiBall\PiBall.prj
-Design Path:        Z:\PCBs\PiBall\PiBall.pcb
+Report Written:     Sunday, November 07, 2021
+Project Path:       Z:\PCBs\PiBall\pi-ball-hw\PiBall.prj
+Design Path:        Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb
 Design Title:       
 Created:            2021-10-29 16:53:36
-Last Saved:         2021-11-05 20:11:26
-Editing Time:       10287 min
+Last Saved:         2021-11-07 14:34:46
+Editing Time:       11478 min
 Units:              thou (precision 0)
 
-Added net "N0525".
-Added net "N0526".
+Added component reference "CONN14" of component "3pin_conn_wide", package "WIDE".
 
-Connected pin "IC1.37" to net "N0525".
-Connected pin "IC1.36" to net "N0526".
-Connected pin "CONN7.1" to net "N0526".
-Connected pin "CONN7.3" to net "N0525".
+Connected pin "CONN14.1" to net "12V".
+Connected pin "CONN14.2" to net "+5V".
+Connected pin "CONN14.3" to net "0V".
 
 
 End Of Report.
