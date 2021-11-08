@@ -1,19 +1,22 @@
 Forward Design Changes Report
 -----------------------------
 
-Report Written:     Sunday, November 07, 2021
+Report Written:     Monday, November 08, 2021
 Project Path:       Z:\PCBs\PiBall\pi-ball-hw\PiBall.prj
 Design Path:        Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb
 Design Title:       
 Created:            2021-10-29 16:53:36
-Last Saved:         2021-11-07 21:17:47
-Editing Time:       11586 min
+Last Saved:         2021-11-08 21:24:13
+Editing Time:       11908 min
 Units:              thou (precision 0)
 
-Added component reference "C49" of component "Capacitor", package "0805".
-
-Connected pin "C49.1" to net "+5V".
-Connected pin "C49.2" to net "0V".
+Changed component reference "U1" from component "74_373", package "SM" to component "74_373", package "DIL".
+Changed component reference "U2" from component "74_373", package "SM" to component "74_373", package "DIL".
+Changed component reference "U3" from component "74_373", package "SM" to component "74_373", package "DIL".
+Changed component reference "U4" from component "74_373", package "SM" to component "74_373", package "DIL".
+Changed component reference "U5" from component "74_373", package "SM" to component "74_373", package "DIL".
+Changed component reference "U6" from component "74_373", package "SM" to component "74_373", package "DIL".
+Changed component reference "U7" from component "74_373", package "SM" to component "74_373", package "DIL".
 
 
 End Of Report.
