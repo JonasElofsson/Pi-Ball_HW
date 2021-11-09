@@ -1,13 +1,13 @@
 Design Rule Check Report
 ------------------------
 
-Report Written:     Monday, November 08, 2021
+Report Written:     Tuesday, November 09, 2021
 Project Path:       Z:\PCBs\PiBall\pi-ball-hw\PiBall.prj
 Design Path:        Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb
 Design Title:       
 Created:            2021-10-29 16:53:36
-Last Saved:         2021-11-08 22:06:34
-Editing Time:       11924 min
+Last Saved:         2021-11-09 19:27:37
+Editing Time:       13208 min
 Units:              thou (precision 0)
 
 
@@ -47,9 +47,13 @@ Dangling Track from (13919,10675) to (13925,10669) on layer Top Copper
 Dangling Track from (13919,10875) to (13925,10869) on layer Top Copper
 Dangling Track from (13919,11075) to (13925,11069) on layer Top Copper
 Dangling Track from (13919,11275) to (13925,11269) on layer Top Copper
+Dangling Track from (13070,11085) to (13070,11095) on layer Top Copper
+Dangling Track from (12490,11025) to (12480,11025) on layer Top Copper
 Dangling Track from (16150,9750) to (16200,9750) on layer Top Copper
+Dangling Track from (12880,10460) to (12885,10460) on layer Top Copper
+Dangling Track from (12900,10810) to (12910,10810) on layer Top Copper
 
-Number of errors found : 27
+Number of errors found : 31
 
 
 Settings
