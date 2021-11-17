@@ -1,43 +1,39 @@
 Design Rule Check Report
 ------------------------
 
-Report Written:     Tuesday, November 09, 2021
+Report Written:     Tuesday, November 16, 2021
 Project Path:       Z:\PCBs\PiBall\pi-ball-hw\PiBall.prj
 Design Path:        Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb
 Design Title:       
 Created:            2021-10-29 16:53:36
-Last Saved:         2021-11-09 19:27:37
-Editing Time:       13208 min
+Last Saved:         2021-11-16 19:08:22
+Editing Time:       17624 min
 Units:              thou (precision 0)
 
 
 Results
 =======
 
-Track to Pad Error (T-P) between (12221 8489) and (12205 8489) on Layer "Top Copper".
-    Error between Component Pad D4.1 (Net '0V') and Track (Net 'SOUND_PWM'), Gap is 8 needs to be 10.
-Track to Pad Error (T-P) between (12211 8478) and (12227 8478) on Layer "Top Copper".
-    Error between Component Pad D4.2 (Net 'SOUND_PWM') and Track (Net '0V'), Gap is 9 needs to be 10.
-Track to Pad Error (T-P) between (12198 8478) and (12181 8478) on Layer "Top Copper".
-    Error between Component Pad D4.2 (Net 'SOUND_PWM') and Track (Net '0V'), Gap is 9 needs to be 10.
-Track to Pad Error (T-P) between (12188 8481) and (12204 8481) on Layer "Top Copper".
-    Error between Component Pad D4.3 (Net '0V') and Track (Net 'SOUND_PWM'), Gap is 9 needs to be 10.
-Pad to Pad Error (P-P) between (13023 6748) and (13017 6753) on Layer "[All]".
-    Error between Component Pad CONN6.5 and Component Pad CONN6.3 (Net 'N0269'), Gap is 7 needs to be 10.
-Track to Track Error (T-T) between (12227 8478) and (12205 8482) on Layer "Top Copper".
-    Error between Track (Net '0V') and Track (Net 'SOUND_PWM'), Gap is 7 needs to be 10.
-Track to Track Error (T-T) between (12227 8478) and (12205 8482) on Layer "Top Copper".
-    Error between Track (Net '0V') and Track (Net 'SOUND_PWM'), Gap is 7 needs to be 10.
 Dangling Track from (13350,9000) to (13350,8975) on layer Top Copper
-Dangling Track from (10225,8700) to (10125,8925) on layer Bottom Copper
-Dangling Track from (9775,10250) to (9775,10275) on layer Bottom Copper
-Dangling Track from (8825,9250) to (9350,9250) on layer Bottom Copper
-Dangling Track from (11600,8950) to (12075,8500) on layer Bottom Copper
-Dangling Track from (16075,8925) to (15150,7200) on layer Bottom Copper
-Dangling Track from (15675,8625) to (15775,8900) on layer Bottom Copper
-Dangling Track from (10175,7225) to (9575,8975) on layer Bottom Copper
-Dangling Track from (8640,11150) to (9400,11300) on layer Bottom Copper
-Dangling Track from (7875,11150) to (9375,11395) on layer Bottom Copper
+Dangling Track from (12685,8045) to (12685,8045) on layer Bottom Copper
+Dangling Track from (12890,8195) to (12820,8160) on layer Bottom Copper
+Dangling Track from (12360,8315) to (12360,8315) on layer Bottom Copper
+Dangling Track from (13100,8230) to (13100,8230) on layer Bottom Copper
+Dangling Track from (13250,8300) to (13250,8300) on layer Bottom Copper
+Dangling Track from (12560,7730) to (12560,7730) on layer Bottom Copper
+Dangling Track from (12690,10740) to (12690,10740) on layer Bottom Copper
+Dangling Track from (12930,11175) to (12930,11175) on layer Bottom Copper
+Dangling Track from (12465,11305) to (12465,11305) on layer Bottom Copper
+Dangling Track from (12145,11200) to (12145,11200) on layer Bottom Copper
+Dangling Track from (12210,10695) to (12210,10695) on layer Bottom Copper
+Dangling Track from (12285,10170) to (12205,10125) on layer Bottom Copper
+Dangling Track from (11600,8940) to (11915,8485) on layer Bottom Copper
+Dangling Track from (10175,7230) to (9520,9020) on layer Bottom Copper
+Dangling Track from (10910,8700) to (10910,8935) on layer Bottom Copper
+Dangling Track from (8805,9210) to (9385,9210) on layer Bottom Copper
+Dangling Track from (8640,11150) to (9400,11295) on layer Bottom Copper
+Dangling Track from (7875,11150) to (9365,11380) on layer Bottom Copper
+Dangling Track from (15150,7225) to (16040,8965) on layer Bottom Copper
 Dangling Track from (13675,8353) to (13665,8343) on layer Top Copper
 Dangling Track from (13194,10675) to (13200,10669) on layer Top Copper
 Dangling Track from (13194,10875) to (13200,10869) on layer Top Copper
@@ -53,7 +49,7 @@ Dangling Track from (16150,9750) to (16200,9750) on layer Top Copper
 Dangling Track from (12880,10460) to (12885,10460) on layer Top Copper
 Dangling Track from (12900,10810) to (12910,10810) on layer Top Copper
 
-Number of errors found : 31
+Number of errors found : 34
 
 
 Settings
@@ -97,6 +93,7 @@ Net Completion               Yes
 Dangling Tracks              Yes
 Net Track Length Differences No
 Nets without Components      No
+Nets on No Connect pins      No
 Nets on No Connect pins      No
 
 

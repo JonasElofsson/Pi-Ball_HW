@@ -1,0 +1,265 @@
+Plot Report
+-----------
+
+Report Written:     Wednesday, November 17, 2021
+Project Path:       Z:\PCBs\PiBall\pi-ball-hw\PiBall.prj
+Design Path:        Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb
+Design Title:       
+Created:            2021-10-29 16:53:36
+Last Saved:         2021-11-17 17:57:45
+Editing Time:       19013 min
+Units:              thou (precision 0)
+
+
+Device Settings
+===============
+
+
+Gerber Settings
+===============
+
+    Leading zero suppression.
+    G01 assumed throughout.
+    Line termination <*> <CR> <LF>.
+    3.5 format absolute inches.
+    Format commands defined in Gerber file.
+    Aperture table defined in Gerber file.
+    Hardware arcs allowed.
+
+
+Drill Settings
+==============
+
+    Excellon Format 1
+    Format 3.5 absolute in inches.
+    Zero suppression None
+
+
+
+Plots Output
+============
+
+    Plot Job: "Z:\PCBs\PiBall\pi-ball-hw\PiBall.mop"
+
+
+Gerber Output
+=============
+
+Z:\PCBs\PiBall\pi-ball-hw\Plots\PiBall - Top Silkscreen.gbr
+
+    Layers:
+    ------------------
+    Top Silkscreen
+
+    D-Code Shape  (thou)
+    -----------------------
+    D70    Round 5.00
+    D71    Round 10.00
+    D20    Round 8.00
+    D21    Round 15.00
+    D22    Round 20.00
+
+Gerber Output
+=============
+
+Z:\PCBs\PiBall\pi-ball-hw\Plots\PiBall - Top Copper.gbr
+
+    Layers:
+    --------------
+    Top Copper
+
+    D-Code Shape  (thou)
+    ------------------------------------------------
+    D19    Round 100.00
+    D70    Round 5.00
+    D71    Round 10.00
+    D20    Round 8.00
+    D21    Round 15.00
+    D23    Round 48.00
+    D24    Round 50.00
+    D25    Round 56.00
+    D26    Round 42.00
+    D27    Round 40.00
+    D28    Round 35.00
+    D29    Square 60.00
+    D72    Round 60.00
+    D74    Round 70.00
+    D75    Rectangle 26.00 X 52.00  Rotation 90
+    D76    Rectangle 40.00 X 48.00
+    D77    Rectangle 26.00 X 52.00
+    D78    Rectangle 25.00 X 80.00  Rotation 90
+    D79    Rectangle 13.00 X 22.00
+    D80    Rectangle 228.00 X 244.00  Rotation 90
+    D81    Rectangle 63.00 X 118.00  Rotation 90
+    D82    Rectangle 63.00 X 98.00
+    D83    Rectangle 79.00 X 158.00
+    D84    Rectangle 98.00 X 256.00
+    D85    Rectangle 63.00 X 110.00
+    D86    Rectangle 228.00 X 244.00
+    D87    Rectangle 63.00 X 118.00
+    D88    Rectangle 40.00 X 100.00  Rotation 90
+    D104   Round 25.00
+    D105   Oval 60.00 X 110.00  Rotation 90
+    D106   Rectangle 22.00 X 52.00  Rotation 90
+
+Gerber Output
+=============
+
+Z:\PCBs\PiBall\pi-ball-hw\Plots\PiBall - Top Copper (Resist).gbr
+
+    Layers:
+    -------------------
+    Top Solder Mask
+
+    D-Code Shape  (thou)
+    ------------------------------------------------
+    D10    Round 54.00
+    D11    Round 62.00
+    D12    Round 56.00
+    D13    Round 48.00
+    D14    Round 46.00
+    D15    Round 66.00
+    D16    Square 66.00
+    D17    Round 76.00
+    D18    Round 106.00
+    D90    Rectangle 32.00 X 58.00  Rotation 90
+    D91    Rectangle 46.00 X 54.00
+    D92    Rectangle 32.00 X 58.00
+    D93    Rectangle 31.00 X 86.00  Rotation 90
+    D94    Rectangle 19.00 X 28.00
+    D95    Rectangle 234.00 X 250.00  Rotation 90
+    D96    Rectangle 69.00 X 124.00  Rotation 90
+    D97    Rectangle 69.00 X 104.00
+    D98    Rectangle 85.00 X 164.00
+    D99    Rectangle 104.00 X 262.00
+    D100   Rectangle 69.00 X 116.00
+    D101   Rectangle 234.00 X 250.00
+    D102   Rectangle 69.00 X 124.00
+    D103   Rectangle 46.00 X 106.00  Rotation 90
+    D107   Oval 66.00 X 116.00  Rotation 90
+    D108   Rectangle 28.00 X 58.00  Rotation 90
+
+Gerber Output
+=============
+
+Z:\PCBs\PiBall\pi-ball-hw\Plots\PiBall - Bottom Copper.gbr
+
+    Layers:
+    -----------------
+    Bottom Copper
+
+    D-Code Shape  (thou)
+    ------------------------------------------
+    D19    Round 100.00
+    D71    Round 10.00
+    D21    Round 15.00
+    D23    Round 48.00
+    D24    Round 50.00
+    D25    Round 56.00
+    D26    Round 42.00
+    D27    Round 40.00
+    D28    Round 35.00
+    D29    Square 60.00
+    D72    Round 60.00
+    D74    Round 70.00
+    D104   Round 25.00
+    D105   Oval 60.00 X 110.00  Rotation 90
+
+Gerber Output
+=============
+
+Z:\PCBs\PiBall\pi-ball-hw\Plots\PiBall - Bottom Copper (Resist).gbr
+
+    Layers:
+    ----------------------
+    Bottom Solder Mask
+
+    D-Code Shape  (thou)
+    ------------------------------------------
+    D10    Round 54.00
+    D11    Round 62.00
+    D12    Round 56.00
+    D13    Round 48.00
+    D14    Round 46.00
+    D15    Round 66.00
+    D16    Square 66.00
+    D17    Round 76.00
+    D18    Round 106.00
+    D107   Oval 66.00 X 116.00  Rotation 90
+
+NC Drill Output
+===============
+
+Z:\PCBs\PiBall\pi-ball-hw\Plots\PiBall - Drill Data - [Through Hole].xln
+
+    Output:
+    -----------------------------
+    Plated Round Drill Holes
+    Unplated Round Drill Holes
+    Plated Slots
+    Unplated Slots
+
+    Tool  Size           Count   ID
+    --------------------------------------
+    T001  0.02400 inches 176   H
+    T002  0.03200 inches 255   E
+    T003  0.03300 inches 2     J
+    T004  0.03500 inches 20    D
+    T005  0.04000 inches 122   B
+    T006  0.04200 inches 120   K
+    T007  0.04500 inches 6     L
+    T008  0.04700 inches 5     P
+    T009  0.06700 inches 59    O
+    T010  0.08000 inches 5     Q
+    T011  0.12500 inches 4     M
+    --------------------------------------
+    Total                774
+    --------------------------------------
+
+
+Gerber Output
+=============
+
+Z:\PCBs\PiBall\pi-ball-hw\Plots\PiBall - Drill Ident Drawing - [Through Hole].gbr
+
+    Layers:
+    ------------------
+    [Through Hole]
+
+
+Drill Ident Drawing
+===================
+
+    Drill Plated Size Shape ID
+    -----------------------------------
+    40    Y      100  Round B
+    35    Y      100  Round D
+    32    Y      100  Round E
+    24    Y      100  Round H
+    33    Y      100  Round J
+    42    Y      100  Round K
+    45    Y      100  Round L
+    125   Y      100  Round M
+    67    Y      100  Round O
+    47    Y      100  Round P
+    80    Y      100  Round Q
+
+    D-Code Shape  (thou)
+    -----------------------
+    D19    Round 100.00
+    D70    Round 5.00
+
+Gerber Output
+=============
+
+Z:\PCBs\PiBall\pi-ball-hw\Plots\PiBall - boardoutline.gbr
+
+    Layers:
+    ------------------
+    Board Outlines
+
+    D-Code Shape  (thou)
+    -----------------------
+    D70    Round 5.00
+
+End Of Report.

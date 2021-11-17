@@ -1,18 +1,24 @@
 Schematic and PCB Check Report
 ------------------------------
 
-Report Written:     Tuesday, November 09, 2021
+Report Written:     Monday, November 15, 2021
 Project Path:       Z:\PCBs\PiBall\pi-ball-hw\PiBall.prj
 Design Path:        Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb
 Design Title:       
 Created:            2021-10-29 16:53:36
-Last Saved:         2021-11-09 19:07:19
-Editing Time:       13184 min
+Last Saved:         2021-11-15 19:08:47
+Editing Time:       16307 min
 Units:              thou (precision 0)
 
 
-Checking integrity of Schematic and Pcb designs in project "PiBall"
-===================================================================
+Checking integrity of Schematic "Z:\PCBs\PiBall\pi-ball-hw\PiBall.sch" with PCB "Z:\PCBs\PiBall\pi-ball-hw\PiBall.pcb"
+======================================================================================================================
+
+The PCB and Schematic designs do not match.
+To bring them into line, you will need to make the following changes to the PCB design:
+
+
+Component 'R' package '0_5W' in PCB is newer version than Schematic, use Update Component to correct this.
 
 
 End Of Report.
